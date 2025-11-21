@@ -1,0 +1,15 @@
+{
+  "name": "joke-api",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Abdoulie",
+  "license": "ISC",
+  "description": "A simple API for jokes",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
